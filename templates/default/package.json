@@ -1,0 +1,17 @@
+{
+  "name": "example",
+  "version": "1.0.0",
+  "description": "My custom discord bot",
+  "scripts": {
+    "start": "discremy start"
+  },
+  "dependencies": {
+    "@discordjs/rest": "1.6.0",
+    "discord.js": "14.11.0",
+    "fs-extra": "11.1.1",
+    "discremy": "^1.0.0",
+    "mongodb": "5.6.0"
+  },
+  "author": "ronaldzav",
+  "license": "MIT"
+}
